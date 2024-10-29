@@ -1,5 +1,3 @@
-# Setup Guide
-
 This document outlines how to set up [my portfolio](https://lunaf28.github.io/LunaFJekyllSite/), built with the Freelancer theme from [Start Bootstrap](https://startbootstrap.com/). The theme is configured to create a clean, one-page portfolio layout that uses posts to show the work rather than separate pages, optimized for freelancers and professionals.
 
 ## Some Background and how to Set Up
