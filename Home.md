@@ -12,6 +12,10 @@ This portfolio showcases various projects and skills, from coding to design work
 - [Graphic Design](#graphic-design)
 - [Contact Me](#contact-me)
 
+### Other Wiki Pages
+- [Page with a little more in depth explanation of the features](https://github.com/LunaF28/LunaFJekyllSite/wiki/Features)
+- [Setup steps for running on your machine](https://github.com/LunaF28/LunaFJekyllSite/wiki/Setup-Guide)
+
 ## About Me
 I'm a new coder and graphic designer, and decided to make this site to showcase my work! I have mainly worked in `Python` and `JavaScript`, but I have recently gotten more into `Markdown` and `HTML`, and in the past I used some `C++` to work with Arduino boards. As for graphic design, I use mainly Canva, but have some Photoshop experience.
 
