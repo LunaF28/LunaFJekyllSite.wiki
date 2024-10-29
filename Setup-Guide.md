@@ -1,8 +1,8 @@
-# Features
+# Setup Guide
 
-This document outlines the key features of [my portfolio](https://lunaf28.github.io/LunaFJekyllSite/), built with the Freelancer theme from [Start Bootstrap](https://startbootstrap.com/). The theme is configured to create a clean, one-page portfolio layout that uses posts to show the work rather than separate pages, optimized for freelancers and professionals.
+This document outlines how to set up [my portfolio](https://lunaf28.github.io/LunaFJekyllSite/), built with the Freelancer theme from [Start Bootstrap](https://startbootstrap.com/). The theme is configured to create a clean, one-page portfolio layout that uses posts to show the work rather than separate pages, optimized for freelancers and professionals.
 
-## Key Features
+## Some Background and how to Set Up
 
 ### 1. Responsive Layout
 The site leverages the Bootstrap framework to provide a fully responsive design that adjusts to different screen sizes, ensuring optimal viewing on mobile, tablet, and desktop devices.
