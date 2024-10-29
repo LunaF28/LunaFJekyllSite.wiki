@@ -46,5 +46,5 @@ bundle update
 bundle exec jekyll serve
 ```
 
-### Issues
+### 5. Issues
 If you are having any issues with setup, contact me at [fothergill.luna@gmail.com](fothergill.luna@gmail.com)!
