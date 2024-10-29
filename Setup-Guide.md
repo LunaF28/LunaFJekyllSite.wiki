@@ -27,24 +27,23 @@ The Gemfile incorporates various plugins to enhance functionality:
 - **jekyll-watch**: Facilitates live updates by monitoring file changes and auto-reloading the server.
 - **webrick**: Used as a lightweight server for local development and testing.
 
-### 4. Dependency Management with Bundler
+### 4. Dependency Management with Bundler and Running The Site
 
 Bundler is used to manage the dependencies specified in the `Gemfile`, ensuring all necessary gems are installed and compatible. The following commands can be used for setting up and maintaining the environment:
 
-- **Install dependencies**:
-```bash
-  bundle install
-```
+To install this Jekyll site locally, follow these steps:
 
-- **Update dependencies**:
-```bash
-bundle update
-```
+#### Install Jekyll
+`gem install jekyll bundler`
 
-- **Serve the site locally**:
-```bash
-bundle exec jekyll serve
-```
+#### Clone the repository
+`git clone https://github.com/yourusername/your-repo.git`
+
+#### Navigate into the directory
+`cd your-repo`
+
+#### Build and serve the site locally
+`bundle exec jekyll serve`
 
 ### 5. Issues
 If you are having any issues with setup, contact me at [fothergill.luna@gmail.com](fothergill.luna@gmail.com)!
