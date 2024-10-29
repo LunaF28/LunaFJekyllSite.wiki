@@ -1,5 +1,3 @@
-# Home
-
 ## Welcome to My Jekyll Portfolio Project
 
 This portfolio showcases various projects and skills, from coding to design work, displayed using Jekyll. Below is a quick guide to what you’ll find here:
