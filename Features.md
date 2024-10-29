@@ -1,5 +1,3 @@
-# Features
-
 ## Jekyll Portfolio Features
 
 This portfolio site is built on **Jekyll** and customized to showcase both coding projects and graphic design work. The design balances clean visuals with easy navigation, enabling visitors to explore each section seamlessly.
